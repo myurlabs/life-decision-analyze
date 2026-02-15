@@ -6,7 +6,7 @@ Life Strategist is an AI-powered decision analysis web app that helps users make
 
 ---
 
-## ✨ Features
+##   Features
 
 - ✅ Smart decision analysis using AI logic
 - 📊 Risk assessment scoring (0–100 scale)
